@@ -31,8 +31,8 @@ def drop_spikes(s, win=7, tol=0.03):
 def build():
     xau, fx, sjc = load_raw()
 
-    xau = drop_spikes(xau.dropna())
-    fx = drop_spikes(fx.dropna())
+    xau = drop_spikes(xau.dropna(), tol=0.08)   # vang bien dong manh that, chi bat loi rat lon
+    fx = drop_spikes(fx.dropna())               # ty gia duoc quan ly chat, 3% la du
 
     # dua ca 3 chuoi ve moc cuoi thang
     df = pd.concat([xau.resample("ME").last(),
