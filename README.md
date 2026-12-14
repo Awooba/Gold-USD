@@ -4,5 +4,8 @@ Dự án cá nhân – Nhập môn tin học lập trình - Học Viện Công N
 Nguyễn Vũ Tuấn Minh - MSV: B26DCCE192 - Lớp: T26CQHT01-B\
 Công cụ: Python, NumPy, Pandas, Matplotlib.
 
-## Cài đặt
+## Cài đặt và chạy
+```bash
 pip install -r requirements.txt
+python src/main.py
+```
